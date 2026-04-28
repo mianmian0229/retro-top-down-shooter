@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Top-Down Shooter</title>
+    <link rel="stylesheet" href="shooter-game.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <!-- Main Menu -->
+        <div id="mainMenu" class="screen active">
+            <h1>RETRO SHOOTER</h1>
+            <div class="menu-buttons">
+                <button id="startBtn" class="menu-btn">START GAME</button>
+                <button id="highScoresBtn" class="menu-btn">HIGH SCORES</button>
+                <button id="controlsBtn" class="menu-btn">CONTROLS</button>
+            </div>
+            <div class="version">v1.0</div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="screen">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div id="gameUI">
+                <div class="hud">
+                    <div class="hud-item">
+                        <span class="label">HEALTH:</span>
+                        <div class="health-bar">
+                            <div id="healthFill" class="health-fill"></div>
+                        </div>
+                    </div>
+                    <div class="hud-item">
+                        <span class="label">SCORE:</span>
+                        <span id="scoreValue" class="value">0</span>
+                    </div>
+                    <div class="hud-item">
+                        <span class="label">LEVEL:</span>
+                        <span id="levelValue" class="value">1</span>
+                    </div>
+                    <div class="hud-item">
+                        <span class="label">WAVE:</span>
+                        <span id="waveValue" class="value">1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pause Menu -->
+        <div id="pauseMenu" class="screen">
+            <h2>PAUSED</h2>
+            <div class="menu-buttons">
+                <button id="resumeBtn" class="menu-btn">RESUME</button>
+                <button id="restartBtn" class="menu-btn">RESTART</button>
+                <button id="mainMenuBtn" class="menu-btn">MAIN MENU</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="screen">
+            <h2>GAME OVER</h2>
+            <div class="final-stats">
+                <div class="stat">
+                    <span class="label">FINAL SCORE:</span>
+                    <span id="finalScore" class="value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">LEVEL REACHED:</span>
+                    <span id="finalLevel" class="value">1</span>
+                </div>
+                <div class="stat">
+                    <span class="label">ENEMIES DEFEATED:</span>
+                    <span id="enemiesKilled" class="value">0</span>
+                </div>
+            </div>
+            <div class="menu-buttons">
+                <button id="playAgainBtn" class="menu-btn">PLAY AGAIN</button>
+                <button id="gameOverMainMenuBtn" class="menu-btn">MAIN MENU</button>
+            </div>
+        </div>
+
+        <!-- High Scores Screen -->
+        <div id="highScoresScreen" class="screen">
+            <h2>HIGH SCORES</h2>
+            <div id="highScoresList" class="high-scores-list">
+                <!-- High scores will be populated by JavaScript -->
+            </div>
+            <div class="menu-buttons">
+                <button id="backBtn" class="menu-btn">BACK</button>
+            </div>
+        </div>
+
+        <!-- Controls Screen -->
+        <div id="controlsScreen" class="screen">
+            <h2>CONTROLS</h2>
+            <div class="controls-info">
+                <div class="control-item">
+                    <span class="key">W A S D</span>
+                    <span class="action">Move Player</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">MOUSE</span>
+                    <span class="action">Aim Direction</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">LEFT CLICK</span>
+                    <span class="action">Shoot</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">P / ESC</span>
+                    <span class="action">Pause Game</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">R</span>
+                    <span class="action">Restart (when game over)</span>
+                </div>
+            </div>
+            <div class="menu-buttons">
+                <button id="controlsBackBtn" class="menu-btn">BACK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="shooter-game.js"></script>
+</body>
+</html>

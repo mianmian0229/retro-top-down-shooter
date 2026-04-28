@@ -2,6 +2,23 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Git Workflow Requirements
+
+**CRITICAL: All changes must be committed to Git with clean commit messages and pushed to GitHub immediately.**
+
+- After every meaningful change or feature addition, you MUST:
+  1. `git add .` - Stage all modified files
+  2. `git commit -m "descriptive commit message"` - Commit with clear message
+  3. `git push` - Push to GitHub repository
+
+- **Commit Message Guidelines:**
+  - Use present tense: "Add enemy AI system" not "Added enemy AI system"
+  - Be specific and descriptive
+  - Include what was changed and why if relevant
+  - Examples: "feat: Add boss battle system", "fix: Resolve collision detection bug", "style: Update retro UI colors"
+
+- **Never leave uncommitted work** - This ensures we can always revert changes and maintain project history
+
 ## Project Overview
 
 This is a retro-style top-down shooter game built with vanilla HTML5 Canvas, CSS, and JavaScript. The game features wave-based enemy spawning, multiple enemy types, progressive difficulty, and a complete UI system with menus and score tracking.
